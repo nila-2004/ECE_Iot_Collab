@@ -1,1 +1,1 @@
-#my project
+print("my project") #my project
